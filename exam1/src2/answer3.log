@@ -1,0 +1,10 @@
+# insmod mydriver.ko 
+# dmesg -c 
+[ 4480.394126] mydriver: /dev/mydriver created
+# cat /dev/mydriver
+Hello world
+# rmmod mydriver.ko 
+# dmesg -c 
+[ 4573.872138] mydriver: /dev/mydriver removed
+# 
+

@@ -1,0 +1,8 @@
+ dmesg -c 
+[ 2513.384356] mydriver: loading out-of-tree module taints kernel.
+[ 2513.393432] mydriver: Hello world
+[ 2525.624496] mydriver: Goodbye world
+# readelf ^C
+
+# readelf -s comment ./mydriver.ko
+-sh: readelf: not found

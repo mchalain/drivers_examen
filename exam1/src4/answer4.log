@@ -1,0 +1,53 @@
+# dmesg
+[ 8108.491001] OF: overlay: WARNING: memory leak will occur if overlay removed, property: /soc/i2c@7e804000/status
+[ 8108.504429] lps25h_training 1-005c: LPS25H ready: /dev/lps25h
+# cat /dev/lps25h 
+38088
+# cat /dev/lps25h 
+38142
+# cat /dev/lps25h 
+38142
+# cat /dev/lps25h 
+38130
+# cat /dev/lps25h 
+38109
+# cat /dev/lps25h 
+38109
+# cat /dev/lps25h 
+38115
+# cat /dev/lps25h 
+38105
+# cat /dev/lps25h 
+38105
+# dmesg
+[ 8108.491001] OF: overlay: WARNING: memory leak will occur if overlay removed, property: /soc/i2c@7e804000/status
+[ 8108.504429] lps25h_training 1-005c: LPS25H ready: /dev/lps25h
+# cat /dev/lps25h 
+38096
+# cat /dev/lps25h 
+38030
+# cat /dev/lps25h 
+37913
+# cat /dev/lps25h 
+37613
+# cat /dev/lps25h 
+37557
+# 
+# cat /dev/lps25h 
+37540
+# ^C
+
+# 
+./tempmon.c: line 5: syntax error: unexpected "("
+# ./tempmon
+Temperature: 37.861 C
+Temperature: 37.850 C
+Temperature: 37.844 C
+Temperature: 37.853 C
+Temperature: 37.844 C
+Temperature: 37.865 C
+Temperature: 37.867 C
+Temperature: 37.848 C
+^C
+# 
+
