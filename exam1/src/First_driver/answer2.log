@@ -1,0 +1,7 @@
+# insmod ./mydriver.ko 
+# rmmod mydriver.ko 
+# dmesg -c
+[ 1103.490702] mydriver: loading out-of-tree module taints kernel.
+[ 1103.499572] Hello world
+[ 1116.618836] Goodbye
+

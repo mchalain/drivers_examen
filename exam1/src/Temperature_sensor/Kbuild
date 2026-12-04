@@ -1,0 +1,2 @@
+obj-m += lps25h.o
+dtbo-y += lps25h.dtbo

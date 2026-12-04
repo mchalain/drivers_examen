@@ -1,0 +1,8 @@
+# (dtoverlay ./mydevice1.dtbo; insmod ./mydriver1.ko; cat /dev/mydevice1; dmesg -c; dtoverlay ./mydevice2.dtbo; cat /dev/mydevice2; dmesg -c
+; rmmod mydriver1) > answer4.log 2>&1
+# cat answer4.log 
+Hello world from mydevice1
+[ 2938.519265] mydriver1: /dev/mydevice1 created
+Hello world from mydevice2
+[ 2938.547817] mydriver1: /dev/mydevice2 created
+
