@@ -1,0 +1,29 @@
++ dtoverlay ./lps25h.dtbo
++ insmod ./lps25h.ko
++ ls -l /dev/lps25h
+crw-rw----    1 root     root       10, 258 Jan  1 00:07 /dev/lps25h
++ cat /dev/lps25h
+39830
++ ./lps25h_app 5
+Temperature: 39.848 C
+Temperature: 39.821 C
+Temperature: 39.836 C
+Temperature: 39.846 C
+Temperature: 39.842 C
++ i2cdetect -y 1
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:          -- -- -- -- -- -- -- -- -- -- -- -- -- 
+10: -- -- -- -- -- -- -- -- -- -- -- -- 1c -- -- -- 
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+30: -- -- -- -- -- -- -- -- -- 39 -- -- -- -- -- -- 
+40: -- -- -- -- -- -- 46 -- -- -- -- -- -- -- -- -- 
+50: -- -- -- -- -- -- -- -- -- -- -- -- UU -- -- 5f 
+60: -- -- -- -- -- -- -- -- -- -- 6a -- -- -- -- -- 
+70: -- -- -- -- -- -- -- --                         
++ dmesg
++ tail -5
+[    9.656738] Segment Routing with IPv6
+[    9.661773] In-situ OAM (IOAM) with IPv6
+[  126.437018] i2c_dev: i2c /dev entries driver
+[  421.626660] lps25h: loading out-of-tree module taints kernel.
+[  421.635539] lps25h_raid 1-005c: LPS25H found, /dev/lps25h created

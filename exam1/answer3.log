@@ -1,0 +1,4 @@
+Hello world
+[  925.818812] mydriver: /dev/mydriver created
+[  925.828290] mydriver: read 12 bytes
+[  925.837681] mydriver: /dev/mydriver removed

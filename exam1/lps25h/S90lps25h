@@ -1,0 +1,21 @@
+#!/bin/sh
+# LPS25H temperature driver: DT overlay + kernel module at boot
+
+case "$1" in
+start)
+printf "Starting lps25h: "
+if [ ! -e /sys/bus/i2c/devices/1-005c ]; then
+/usr/sbin/dtoverlay /lib/firmware/lps25h.dtbo
+fi
+modprobe lps25h && echo "OK" || echo "FAIL"
+;;
+stop)
+printf "Stopping lps25h: "
+rmmod lps25h && echo "OK" || echo "FAIL"
+;;
+*)
+echo "Usage: $0 {start|stop}"
+exit 1
+;;
+esac
+exit 0

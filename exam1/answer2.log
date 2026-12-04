@@ -1,0 +1,13 @@
++ insmod ./mydriver.ko
++ rmmod mydriver
++ dmesg -c
+[  431.263682] mydriver: loading out-of-tree module taints kernel.
+[  431.272539] mydriver: Hello world
+[  431.393203] mydriver: Goodbye
++ readelf -p .comment ./mydriver.ko   (run in Docker: no readelf on the board)
+
+String dump of section '.comment':
+  [     1]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+  [    2d]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+  [    59]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+
