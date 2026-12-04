@@ -1,0 +1,28 @@
+#!/bin/sh
+# Charge l'overlay device tree du capteur LPS25H.
+# Le module lps25h.ko est charge avant par S11modules.
+
+OVERLAY=/usr/share/lps25h/lps25h.dtbo
+CONFIGFS=/sys/kernel/config/device-tree/overlays/lps25h
+
+start() {
+	printf 'Starting lps25h overlay: '
+	if dtoverlay "$OVERLAY" >/dev/null 2>&1; then
+		echo OK
+	else
+		echo FAIL
+	fi
+}
+
+stop() {
+	printf 'Stopping lps25h overlay: '
+	rmdir "$CONFIGFS" 2>/dev/null
+	echo OK
+}
+
+case "$1" in
+	start) start ;;
+	stop) stop ;;
+	restart|reload) stop; sleep 1; start ;;
+	*) echo "Usage: $0 {start|stop|restart|reload}"; exit 1 ;;
+esac
