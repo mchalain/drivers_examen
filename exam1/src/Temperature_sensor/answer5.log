@@ -1,0 +1,11 @@
+# dtoverlay ./lps25h.dtbo 
+# insmod ./lps25h.ko 
+# dmesg | tail
+[ 2938.577679] mydriver1: /dev/mydevice2 removed
+[ 2938.583122] mydriver1: /dev/mydevice1 removed
+[ 3517.337426] i2c_dev: i2c /dev entries driver
+[ 5036.782488] OF: overlay: WARNING: memory leak will occur if overlay removed, property: /soc/i2c@7e804000/status
+[ 5045.144356] lps25h 1-005c: LPS25H ready, /dev/lps25h created
+# cat /dev/lps25h 
+41.369
+

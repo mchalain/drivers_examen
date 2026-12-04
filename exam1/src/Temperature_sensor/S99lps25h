@@ -1,0 +1,10 @@
+#!/bin/sh
+case "$1" in
+  start)
+	dtoverlay /root/lps25h.dtbo
+	modprobe lps25h
+	;;
+  stop)
+	rmmod lps25h
+	;;
+esac
