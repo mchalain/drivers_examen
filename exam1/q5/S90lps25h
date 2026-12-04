@@ -1,0 +1,27 @@
+#!/bin/sh
+# Start LPS25H temperature driver and the tempmon application
+
+case "$1" in
+start)
+	printf "Starting lps25h: "
+	dtoverlay /usr/share/lps25h/lps25h.dtbo
+	modprobe lps25h
+	/usr/bin/tempmon 40 2 5 > /var/log/tempmon.log 2>&1 &
+	echo "OK"
+	;;
+stop)
+	printf "Stopping lps25h: "
+	killall tempmon 2>/dev/null
+	rmmod lps25h 2>/dev/null
+	echo "OK"
+	;;
+restart)
+	"$0" stop
+	"$0" start
+	;;
+*)
+	echo "Usage: $0 {start|stop|restart}"
+	exit 1
+	;;
+esac
+exit 0
