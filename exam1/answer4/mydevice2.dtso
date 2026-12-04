@@ -1,0 +1,17 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "brcm,bcm2837";
+
+	fragment@0 {
+		target-path = "/";
+		__overlay__ {
+			mydevice2 {
+				compatible = "training,mydevice";
+				label = "mydevice2";
+				status = "okay";
+			};
+		};
+	};
+};

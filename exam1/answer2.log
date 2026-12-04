@@ -1,0 +1,3 @@
+insmod: ERROR: could not insert module ./mydriver1.ko: File exists
+[ 1150.886688] Goodbye world
+sh: readelf: not found

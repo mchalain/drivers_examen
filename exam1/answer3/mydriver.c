@@ -1,0 +1,43 @@
+#include <linux/module.h>
+#include <linux/miscdevice.h>
+#include <linux/fs.h>
+
+static const char msg[] = "Hello world\n";
+
+static ssize_t mydriver_read(struct file *f, char __user *buf,
+			     size_t len, loff_t *off)
+{
+	return simple_read_from_buffer(buf, len, off, msg, sizeof(msg) - 1);
+}
+
+static const struct file_operations mydriver_fops = {
+	.owner = THIS_MODULE,
+	.read  = mydriver_read,
+};
+
+static struct miscdevice mydriver_misc = {
+	.minor = MISC_DYNAMIC_MINOR,
+	.name  = "mydriver",
+	.fops  = &mydriver_fops,
+};
+
+static int __init mydriver_init(void)
+{
+	int ret = misc_register(&mydriver_misc);
+
+	if (!ret)
+		pr_info("mydriver: /dev/mydriver created\n");
+	return ret;
+}
+
+static void __exit mydriver_exit(void)
+{
+	misc_deregister(&mydriver_misc);
+	pr_info("mydriver: removed\n");
+}
+
+module_init(mydriver_init);
+module_exit(mydriver_exit);
+MODULE_LICENSE("GPL");
+MODULE_AUTHOR("Jeremy DIEVAL");
+MODULE_DESCRIPTION("Hello world char device");
