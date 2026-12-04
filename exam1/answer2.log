@@ -1,0 +1,3 @@
+[  712.552971] mydriver: loading out-of-tree module taints kernel.
+[  712.561152] Hello world
+[  712.623623] Goodbye

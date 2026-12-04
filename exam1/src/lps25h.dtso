@@ -1,0 +1,14 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+    fragment@0 {
+        target = <&i2c1>;
+        __overlay__ {
+            lps25h@5c {
+                compatible = "st,lps25h";
+                reg = <0x5c>;
+            };
+        };
+    };
+};

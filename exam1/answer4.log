@@ -1,0 +1,8 @@
+Hello world from mydevice1
+[ 1570.770075] mydriver1: probe mydevice1
+[ 1570.779606] mydriver1: read() on mydevice1
+[ 1570.785075] mydriver1: read() on mydevice1
+Hello world from mydevice2
+[ 1570.812872] mydriver1: probe mydevice2
+[ 1570.833356] mydriver1: read() on mydevice2
+[ 1570.838602] mydriver1: read() on mydevice2

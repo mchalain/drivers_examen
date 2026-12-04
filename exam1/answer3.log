@@ -1,0 +1,5 @@
+Hello world
+[ 1162.397826] mydriver: loaded
+[ 1162.406377] mydriver: read()
+[ 1162.410880] mydriver: read()
+[ 1162.419678] mydriver: unloaded
