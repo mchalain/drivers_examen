@@ -1,0 +1,23 @@
+#!/bin/sh
+# Load the LPS25H temperature sensor overlay and driver at boot
+
+case "$1" in
+start)
+	printf "Starting lps25h: "
+	dtoverlay /usr/share/lps25h/lps25h.dtbo
+	modprobe lps25h_temp && echo "OK" || echo "FAIL"
+	;;
+stop)
+	printf "Stopping lps25h: "
+	rmmod lps25h_temp && echo "OK" || echo "FAIL"
+	;;
+restart)
+	"$0" stop
+	"$0" start
+	;;
+*)
+	echo "Usage: $0 {start|stop|restart}"
+	exit 1
+	;;
+esac
+exit 0
