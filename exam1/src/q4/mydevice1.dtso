@@ -1,0 +1,14 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+	fragment@0 {
+		target-path = "/";
+		__overlay__ {
+			mydevice1 {
+				compatible = "training,mydriver";
+				devname = "mydevice1";
+			};
+		};
+	};
+};

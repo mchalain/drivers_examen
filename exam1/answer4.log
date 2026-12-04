@@ -1,0 +1,8 @@
+Hello world from mydevice1
+[  977.070024] mydriver1 mydevice1: probe: creating /dev/mydevice1
+[  977.081717] mydriver1: read mydevice1
+[  977.086650] mydriver1: read mydevice1
+Hello world from mydevice2
+[  977.112490] mydriver1 mydevice2: probe: creating /dev/mydevice2
+[  977.135287] mydriver1: read mydevice2
+[  977.140241] mydriver1: read mydevice2
