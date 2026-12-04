@@ -1,0 +1,14 @@
++ dmesg -c
++ dtoverlay ./lps25h.dtbo
++ insmod ./lps25h_temp.ko
++ ls -l /dev/lps25h
+crw-rw----    1 root     root       10, 258 Jan  1 00:32 /dev/lps25h
++ sleep 2
++ cat /dev/lps25h
+31705
++ chmod +x tempapp
++ ./tempapp
+Temperature: 31.70 C
++ dmesg -c
+[ 1951.561288] OF: overlay: WARNING: memory leak will occur if overlay removed, property: /soc/i2c@7e804000/status
+[ 1951.584726] lps25h_temp 1-005c: LPS25H found (WHO_AM_I=0xbd), /dev/lps25h created
