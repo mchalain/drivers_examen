@@ -42,6 +42,45 @@ static int lps25h_read_temp(struct lps25h *dev, int *mdeg)
 	return 0;
 }
 
+#include <linux/hwmon.h>
+
+static umode_t lps25h_is_visible(const void *data,
+				 enum hwmon_sensor_types type,
+				 u32 attr, int channel)
+{
+	return 0444;
+}
+
+static int lps25h_hwmon_read(struct device *hdev, enum hwmon_sensor_types type,
+			     u32 attr, int channel, long *val)
+{
+	struct lps25h *dev = dev_get_drvdata(hdev);
+	int mdeg, ret;
+
+	if (type != hwmon_temp || attr != hwmon_temp_input)
+		return -EOPNOTSUPP;
+	ret = lps25h_read_temp(dev, &mdeg);
+	if (ret)
+		return ret;
+	*val = mdeg;	/* hwmon unit: milli-degrees Celsius */
+	return 0;
+}
+
+static const struct hwmon_ops lps25h_hwmon_ops = {
+	.is_visible = lps25h_is_visible,
+	.read = lps25h_hwmon_read,
+};
+
+static const struct hwmon_channel_info * const lps25h_info[] = {
+	HWMON_CHANNEL_INFO(temp, HWMON_T_INPUT),
+	NULL
+};
+
+static const struct hwmon_chip_info lps25h_chip_info = {
+	.ops = &lps25h_hwmon_ops,
+	.info = lps25h_info,
+};
+
 static ssize_t lps25h_read(struct file *file, char __user *buf,
 			   size_t len, loff_t *off)
 {
@@ -70,6 +109,7 @@ static const struct file_operations lps25h_fops = {
 static int lps25h_probe(struct i2c_client *client)
 {
 	struct lps25h *dev;
+	struct device *hwmon;
 	int id, ret;
 
 	id = i2c_smbus_read_byte_data(client, LPS25H_WHO_AM_I);
@@ -96,6 +136,11 @@ static int lps25h_probe(struct i2c_client *client)
 	dev->misc.fops   = &lps25h_fops;
 	dev->misc.parent = &client->dev;
 	i2c_set_clientdata(client, dev);
+
+	hwmon = devm_hwmon_device_register_with_info(&client->dev, "lps25h",
+						     dev, &lps25h_chip_info, NULL);
+	if (IS_ERR(hwmon))
+		return PTR_ERR(hwmon);
 
 	ret = misc_register(&dev->misc);
 	if (ret)
