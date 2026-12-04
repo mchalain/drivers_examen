@@ -1,0 +1,4 @@
+Hello world
+[ 2389.879315] mydriver1 mydevice1: /dev/mydevice1 created
+Hello world
+[ 2389.908582] mydriver1 mydevice2: /dev/mydevice2 created

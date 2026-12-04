@@ -1,0 +1,26 @@
+#!/bin/sh
+# Charge l'overlay et le driver LPS25H au demarrage
+
+DTBO=/usr/share/lps25h/lps25h-temp.dtbo
+KO=/lib/modules/$(uname -r)/extra/lps25h_temp.ko
+
+case "$1" in
+start)
+	echo "Starting LPS25H temperature driver"
+	dtoverlay "$DTBO"
+	modprobe lps25h_temp 2>/dev/null || insmod "$KO"
+	;;
+stop)
+	echo "Stopping LPS25H temperature driver"
+	rmmod lps25h_temp
+	;;
+restart)
+	"$0" stop
+	"$0" start
+	;;
+*)
+	echo "Usage: $0 {start|stop|restart}"
+	exit 1
+	;;
+esac
+exit 0
