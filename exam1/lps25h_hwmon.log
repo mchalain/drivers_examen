@@ -1,0 +1,14 @@
+ 00:00:15 up 0 min,  load average: 0.22, 0.04, 0.01
+lps25h                 12288  0
+[    4.867315] lps25h: loading out-of-tree module taints kernel.
+[    6.007377] lps25h 1-005c: LPS25H found (id 0xbd), /dev/lps25h + hwmon2 ready
+/sys/class/hwmon/hwmon0: cpu_thermal
+/sys/class/hwmon/hwmon1: rpi_volt
+/sys/class/hwmon/hwmon2: lps25h
+52078
+34786
+34786
+source: /sys/class/hwmon/hwmon2/temp1_input
+temperature: 34.79 C (threshold 25.0 C) -> fan ON
+temperature: 34.79 C (threshold 25.0 C) -> fan ON
+temperature: 34.80 C (threshold 25.0 C) -> fan ON

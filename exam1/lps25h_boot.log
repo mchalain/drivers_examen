@@ -1,0 +1,8 @@
+ 00:00:53 up 0 min,  load average: 0.15, 0.04, 0.01
+lps25h                 12288  0
+[    4.827980] lps25h: loading out-of-tree module taints kernel.
+[    6.008065] lps25h 1-005c: LPS25H found (id 0xbd), /dev/lps25h ready
+crw-rw----    1 root     root       10, 258 Jan  1 00:00 /dev/lps25h
+temperature: 34.33 C (threshold 25.0 C) -> fan ON
+temperature: 34.33 C (threshold 25.0 C) -> fan ON
+temperature: 34.34 C (threshold 25.0 C) -> fan ON

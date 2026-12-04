@@ -1,0 +1,10 @@
+sensor: /sys/class/hwmon/hwmon2/temp1_input
+cpu   : /sys/class/hwmon/hwmon0/temp1_input
+factor: 1.50, threshold: 25.0 C, hysteresis: 1.0 C
+sensor 34.96 C, cpu 50.46 C -> ambient 24.63 C -> fan OFF
+sensor 34.97 C, cpu 50.46 C -> ambient 24.64 C -> fan OFF
+sensor 34.97 C, cpu 50.46 C -> ambient 24.64 C -> fan OFF
+sensor: /sys/class/hwmon/hwmon2/temp1_input
+cpu   : /sys/class/hwmon/hwmon0/temp1_input
+factor: 0.00, threshold: 25.0 C, hysteresis: 1.0 C
+sensor 34.97 C (no compensation) -> fan ON

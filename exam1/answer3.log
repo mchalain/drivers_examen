@@ -1,0 +1,7 @@
+Hello world
+[  767.228050] mydriver: /dev/mydriver created
+[  767.237789] mydriver: open
+[  767.242071] mydriver: read
+[  767.246231] mydriver: read
+[  767.250341] mydriver: release
+[  767.258651] mydriver: removed

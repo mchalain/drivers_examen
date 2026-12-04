@@ -1,0 +1,5 @@
+[ 1486.647427] lps25h 1-005c: LPS25H found (id 0xbd), /dev/lps25h ready
+33946
+temperature: 33.95 C (threshold 25.0 C) -> fan ON
+temperature: 33.95 C (threshold 25.0 C) -> fan ON
+temperature: 33.94 C (threshold 25.0 C) -> fan ON

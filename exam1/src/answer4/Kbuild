@@ -1,0 +1,2 @@
+obj-m += mydriver1.o
+dtbo-y += mydevice1.dtbo mydevice2.dtbo

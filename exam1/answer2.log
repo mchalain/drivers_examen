@@ -1,0 +1,11 @@
+[  460.907280] mydriver: loading out-of-tree module taints kernel.
+[  460.914735] Hello world
+[  460.963352] Goodbye world
+sh: readelf: not found
+--- readelf -p .comment ./mydriver.ko (toolchain readelf, absent on the board) ---
+
+String dump of section '.comment':
+  [     1]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+  [    2d]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+  [    59]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+
