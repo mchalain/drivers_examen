@@ -1,0 +1,2 @@
+obj-m += lps25h_temp.o
+dtbo-y += lps25h.dtbo
