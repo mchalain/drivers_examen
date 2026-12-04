@@ -1,0 +1,8 @@
+Hello world
+[ 3727.615346] mydriver1 mydevice1: created /dev/mydevice1
+[ 3727.625573] mydevice1: read
+[ 3727.629299] mydevice1: read
+Hello world
+[ 3727.651584] mydriver1 mydevice2: created /dev/mydevice2
+[ 3727.672958] mydevice2: read
+[ 3727.676600] mydevice2: read

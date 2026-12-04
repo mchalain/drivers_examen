@@ -1,0 +1,9 @@
+[ 1739.257536] Hello world
+[ 1739.322755] Goodbye
+--- readelf (lancé dans le conteneur, absent de la carte) ---
+
+String dump of section '.comment':
+  [     1]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+  [    2d]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+  [    59]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+

@@ -1,0 +1,10 @@
+#!/bin/sh
+case "$1" in
+  start)
+    modprobe lps25h_temp
+    dtoverlay /lib/firmware/lps25h.dtbo
+    ;;
+  stop)
+    rmmod lps25h_temp
+    ;;
+esac
