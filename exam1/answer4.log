@@ -1,0 +1,14 @@
+# dtoverlay ./mydevice1.dtbo
+# insmod ./mydriver1.ko
+# cat /dev/mydevice1
+Hello world from mydevice1
+# dmesg -c
+[ 2976.735551] mydriver1 mydevice1: created /dev/mydevice1
+# dtoverlay ./mydevice2.dtbo
+# cat /dev/mydevice2
+Hello world from mydevice2
+# dmesg -c
+[ 2988.741646] mydriver1 mydevice2: created /dev/mydevice2
+# rmmod mydriver1
+# 
+
