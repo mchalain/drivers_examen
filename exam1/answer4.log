@@ -1,0 +1,14 @@
+# dtoverlay ./mydevice1.dtbo
+# insmod ./mydriver1.ko
+# cat /dev/mydevice1
+Hello world from mydevice1
+# dmesg -c
+[ 1696.151136] mydriver1 mydevice1: probe: /dev/mydevice1 created
+[ 1699.702696] mydriver1: open /dev/mydevice1
+# dtoverlay ./mydevice2.dtbo
+# cat /dev/mydevice2
+Hello world from mydevice2
+# dmesg -c
+[ 1706.466291] mydriver1 mydevice2: probe: /dev/mydevice2 created
+[ 1710.491433] mydriver1: open /dev/mydevice2
+# rmmod mydriver1

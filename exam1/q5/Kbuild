@@ -1,0 +1,3 @@
+obj-m+=lps25h.o
+dtbo-y+=lps25h.dtbo
+app-y+=fanctl

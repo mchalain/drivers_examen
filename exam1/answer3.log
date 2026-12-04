@@ -1,0 +1,5 @@
+[ 1201.732888] mydriver: /dev/mydriver created (minor 258)
+[ 1206.243041] mydriver: open()
+[ 1206.248372] mydriver: read() 12 bytes
+[ 1206.254374] mydriver: release()
+[ 1210.366175] mydriver: removed
