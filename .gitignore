@@ -13,3 +13,4 @@ modules.order
 *.d
 !*.d/
 
+exam1/src/tempmon

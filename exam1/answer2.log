@@ -1,0 +1,76 @@
+[ 1843.914932] mydriver: Hello world
+[ 1843.993024] mydriver: Goodbye world
+
+String dump of section '.comment':
+  [     1]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+  [    2d]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+  [    59]  GCC: (Buildroot 2025.11.3 mchalain) 14.3.0
+
+
+Symbol table '.symtab' contains 65 entries:
+   Num:    Value  Size Type    Bind   Vis      Ndx Name
+     0: 00000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 00000000     0 SECTION LOCAL  DEFAULT    1 .note.gnu.build-id
+     2: 00000000     0 SECTION LOCAL  DEFAULT    2 .note.Linux
+     3: 00000000     0 SECTION LOCAL  DEFAULT    3 .text
+     4: 00000000     0 SECTION LOCAL  DEFAULT    4 .init.text
+     5: 00000000     0 SECTION LOCAL  DEFAULT    6 .exit.text
+     6: 00000000     0 SECTION LOCAL  DEFAULT    8 .data
+     7: 00000000     0 SECTION LOCAL  DEFAULT    9 .exit.data
+     8: 00000000     0 SECTION LOCAL  DEFAULT   11 .init.data
+     9: 00000000     0 SECTION LOCAL  DEFAULT   13 .gnu.linkonce.th[...]
+    10: 00000000     0 SECTION LOCAL  DEFAULT   15 .plt
+    11: 00000000     0 SECTION LOCAL  DEFAULT   16 .rodata.str1.4
+    12: 00000000     0 SECTION LOCAL  DEFAULT   17 .ARM.extab.init.text
+    13: 00000000     0 SECTION LOCAL  DEFAULT   18 .ARM.exidx.init.text
+    14: 00000000     0 SECTION LOCAL  DEFAULT   20 .ARM.extab.exit.text
+    15: 00000000     0 SECTION LOCAL  DEFAULT   21 .ARM.exidx.exit.text
+    16: 00000000     0 SECTION LOCAL  DEFAULT   23 .modinfo
+    17: 00000000     0 SECTION LOCAL  DEFAULT   24 __mcount_loc
+    18: 00000000     0 SECTION LOCAL  DEFAULT   26 __versions
+    19: 00000000     0 SECTION LOCAL  DEFAULT   27 .init.plt
+    20: 00000000     0 SECTION LOCAL  DEFAULT   28 .bss
+    21: 00000000     0 SECTION LOCAL  DEFAULT   29 .note.GNU-stack
+    22: 00000000     0 SECTION LOCAL  DEFAULT   30 .comment
+    23: 00000000     0 SECTION LOCAL  DEFAULT   31 .ARM.attributes
+    24: 00000000     0 FILE    LOCAL  DEFAULT  ABS module-common.c
+    25: 0000008a    59 OBJECT  LOCAL  DEFAULT   23 __UNIQUE_ID_verm[...]
+    26: 00000000     0 NOTYPE  LOCAL  DEFAULT    2 $d
+    27: 00000000    24 OBJECT  LOCAL  DEFAULT    2 _note_19
+    28: 00000018    24 OBJECT  LOCAL  DEFAULT    2 _note_18
+    29: 00000000     0 FILE    LOCAL  DEFAULT  ABS mydriver.c
+    30: 00000000     0 NOTYPE  LOCAL  DEFAULT   16 $d
+    31: 00000000     0 NOTYPE  LOCAL  DEFAULT   16 .LC0
+    32: 00000000     0 NOTYPE  LOCAL  DEFAULT    4 $a
+    33: 00000000    32 FUNC    LOCAL  DEFAULT    4 mydriver_init
+    34: 00000000     0 NOTYPE  LOCAL  DEFAULT   18 $d
+    35: 0000001c     0 NOTYPE  LOCAL  DEFAULT   16 .LC1
+    36: 00000000     0 NOTYPE  LOCAL  DEFAULT    6 $a
+    37: 00000000    12 FUNC    LOCAL  DEFAULT    6 mydriver_exit
+    38: 00000000     0 NOTYPE  LOCAL  DEFAULT   21 $d
+    39: 00000000     0 NOTYPE  LOCAL  DEFAULT    9 $d
+    40: 00000000     4 OBJECT  LOCAL  DEFAULT    9 __UNIQUE_ID___ad[...]
+    41: 00000000     0 NOTYPE  LOCAL  DEFAULT   11 $d
+    42: 00000000     4 OBJECT  LOCAL  DEFAULT   11 __UNIQUE_ID___ad[...]
+    43: 00000000    51 OBJECT  LOCAL  DEFAULT   23 __UNIQUE_ID_desc[...]
+    44: 00000033    17 OBJECT  LOCAL  DEFAULT   23 __UNIQUE_ID_author146
+    45: 00000044    12 OBJECT  LOCAL  DEFAULT   23 __UNIQUE_ID_lice[...]
+    46: 00000000     0 FILE    LOCAL  DEFAULT  ABS mydriver.mod.c
+    47: 00000000     0 NOTYPE  LOCAL  DEFAULT   13 $d
+    48: 00000050    35 OBJECT  LOCAL  DEFAULT   23 __UNIQUE_ID_srcv[...]
+    49: 00000073     9 OBJECT  LOCAL  DEFAULT   23 __UNIQUE_ID_depe[...]
+    50: 0000007c    14 OBJECT  LOCAL  DEFAULT   23 __UNIQUE_ID_name143
+    51: 00000000     0 NOTYPE  LOCAL  DEFAULT   26 $d
+    52: 00000000   256 OBJECT  LOCAL  DEFAULT   26 ____versions
+    53: 00000000     0 NOTYPE  LOCAL  DEFAULT   23 $d
+    54: 00000000     0 NOTYPE  LOCAL  DEFAULT   24 $d
+    55: 00000050     0 NOTYPE  LOCAL  DEFAULT   23 $d
+    56: 0000008a     0 NOTYPE  LOCAL  DEFAULT   23 $d
+    57: 00000000   768 OBJECT  GLOBAL DEFAULT   13 __this_module
+    58: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND __aeabi_unwind_c[...]
+    59: 00000004     0 NOTYPE  GLOBAL DEFAULT    8 __stop_alloc_tags
+    60: 00000000    12 FUNC    GLOBAL DEFAULT    6 cleanup_module
+    61: 00000000    32 FUNC    GLOBAL DEFAULT    4 init_module
+    62: 00000004     0 NOTYPE  GLOBAL DEFAULT    8 __start_alloc_tags
+    63: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND _printk
+    64: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND __gnu_mcount_nc
